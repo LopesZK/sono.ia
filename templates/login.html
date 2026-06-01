@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Login</title>
+
+    <style>
+
+        body{
+            background:#111;
+            color:white;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            font-family:Arial;
+        }
+
+        .box{
+            background:#1e1e1e;
+            padding:40px;
+            border-radius:20px;
+            width:300px;
+        }
+
+        input{
+            width:100%;
+            padding:12px;
+            margin-top:10px;
+            border:none;
+            border-radius:10px;
+        }
+
+        button{
+            width:100%;
+            padding:12px;
+            margin-top:20px;
+            border:none;
+            border-radius:10px;
+            background:red;
+            color:white;
+            font-size:18px;
+            cursor:pointer;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <div class="box">
+
+        <h1>LOGIN</h1>
+
+        <form method="POST">
+
+            <input
+                type="text"
+                name="usuario"
+                placeholder="Usuário"
+            >
+
+            <input
+                type="password"
+                name="senha"
+                placeholder="Senha"
+            >
+
+            <button type="submit">
+
+                Entrar
+
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
